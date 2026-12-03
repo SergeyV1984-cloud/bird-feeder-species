@@ -1,0 +1,41 @@
+{
+  "author": "Вощук С.А.",
+  "group": "М26-525",
+  "student_id": "М265465",
+  "region": "Свердловская обл., д. Гусево",
+  "start_date": "2026-12-01",
+  "folder_url": "https://drive.google.com/drive/folders/1bPKQdAFeBpjZYqfx5gPaYt4dwMhFaJUp?usp=drive_link",
+  "folder_name": "публичная папка 1bPKQdAFeBpjZYqfx5gPaYt4dwMhFaJUp",
+  "include_subfolders": true,
+  "data_source": "Демонстрационный набор из 7 изображений. Первоисточники, условия использования, место и время съёмки не установлены.",
+  "model": "convnext_v2_tiny_intermediate-eu-common",
+  "device": "cpu",
+  "min_score": 0.7,
+  "input_photos": 7,
+  "candidate_species_count": 6,
+  "metrics": {
+    "evaluation_status": "completed",
+    "labelled_images": 7,
+    "total_input_images": 7,
+    "annotation_origin": "visual assistant review; not expert verified",
+    "suitable_images": 7,
+    "unsuitable_images": 0,
+    "unsuitable_images_above_threshold": 0,
+    "top1_accuracy": 1.0,
+    "top3_accuracy": 1.0,
+    "macro_f1": 1.0,
+    "majority_baseline_accuracy": 0.2857142857142857,
+    "coverage_above_threshold": 1.0,
+    "accuracy_above_threshold": 1.0,
+    "actual_species_count": 6,
+    "predicted_species_count_on_labelled_images": 6,
+    "extra_species": [],
+    "missed_species": []
+  },
+  "versions": {
+    "torch": "2.10.0+cpu",
+    "torchvision": "0.25.0+cpu",
+    "birder": "0.8.4",
+    "Pillow": "12.0.0"
+  }
+}

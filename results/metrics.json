@@ -1,0 +1,19 @@
+{
+  "evaluation_status": "completed",
+  "labelled_images": 7,
+  "total_input_images": 7,
+  "annotation_origin": "visual assistant review; not expert verified",
+  "suitable_images": 7,
+  "unsuitable_images": 0,
+  "unsuitable_images_above_threshold": 0,
+  "top1_accuracy": 1.0,
+  "top3_accuracy": 1.0,
+  "macro_f1": 1.0,
+  "majority_baseline_accuracy": 0.2857142857142857,
+  "coverage_above_threshold": 1.0,
+  "accuracy_above_threshold": 1.0,
+  "actual_species_count": 6,
+  "predicted_species_count_on_labelled_images": 6,
+  "extra_species": [],
+  "missed_species": []
+}

@@ -1,0 +1,708 @@
+﻿class_id,model_label,display_name
+0,African blue tit,African blue tit
+1,African desert warbler,African desert warbler
+2,Algerian nuthatch,Algerian nuthatch
+3,Alpine accentor,Alpine accentor
+4,Alpine chough,Alpine chough
+5,Alpine swift,Alpine swift
+6,American bittern,American bittern
+7,American black duck,American black duck
+8,American golden plover,American golden plover
+9,American robin,American robin
+10,American wigeon,American wigeon
+11,Aquatic warbler,Aquatic warbler
+12,Arabian babbler,Arabian babbler
+13,Arabian green bee-eater,Arabian green bee-eater
+14,Arabian warbler,Arabian warbler
+15,Arctic redpoll,Arctic redpoll
+16,Arctic tern,Arctic tern
+17,Arctic warbler,Arctic warbler
+18,Armenian gull,Armenian gull
+19,Asian brown flycatcher,Asian brown flycatcher
+20,Asian crimson-winged finch,Asian crimson-winged finch
+21,Asian desert warbler,Asian desert warbler
+22,Atlantic canary,Atlantic canary
+23,Atlantic puffin,Atlantic puffin
+24,Atlas pied flycatcher,Atlas pied flycatcher
+25,Atlas wheatear,Atlas wheatear
+26,Audouins gull,Audouins gull
+27,Azure tit,Белая лазоревка
+28,Azure-winged magpie,Azure-winged magpie
+29,Baikal teal,Baikal teal
+30,Baillons crake,Baillons crake
+31,Bairds sandpiper,Bairds sandpiper
+32,Balearic shearwater,Balearic shearwater
+33,Balearic warbler,Balearic warbler
+34,Band-rumped storm petrel,Band-rumped storm petrel
+35,Bar-headed goose,Bar-headed goose
+36,Bar-tailed godwit,Bar-tailed godwit
+37,Bar-tailed lark,Bar-tailed lark
+38,Barbary partridge,Barbary partridge
+39,Barn owl,Barn owl
+40,Barn swallow,Barn swallow
+41,Barnacle goose,Barnacle goose
+42,Barolo shearwater,Barolo shearwater
+43,Barred warbler,Barred warbler
+44,Barrows goldeneye,Barrows goldeneye
+45,Basra reed warbler,Basra reed warbler
+46,Bearded reedling,Bearded reedling
+47,Bearded vulture,Bearded vulture
+48,Belted kingfisher,Belted kingfisher
+49,Berthelots pipit,Berthelots pipit
+50,Bimaculated lark,Bimaculated lark
+51,Black francolin,Black francolin
+52,Black grouse,Black grouse
+53,Black guillemot,Black guillemot
+54,Black kite,Black kite
+55,Black lark,Black lark
+56,Black redstart,Black redstart
+57,Black scoter,Black scoter
+58,Black stork,Black stork
+59,Black tern,Black tern
+60,Black wheatear,Black wheatear
+61,Black woodpecker,Black woodpecker
+62,Black-bellied sandgrouse,Black-bellied sandgrouse
+63,Black-billed cuckoo,Black-billed cuckoo
+64,Black-browed albatross,Black-browed albatross
+65,Black-crowned night heron,Black-crowned night heron
+66,Black-crowned sparrow-lark,Black-crowned sparrow-lark
+67,Black-crowned tchagra,Black-crowned tchagra
+68,Black-headed bunting,Black-headed bunting
+69,Black-headed gull,Black-headed gull
+70,Black-legged kittiwake,Black-legged kittiwake
+71,Black-necked grebe,Black-necked grebe
+72,Black-tailed godwit,Black-tailed godwit
+73,Black-throated accentor,Black-throated accentor
+74,Black-throated loon,Black-throated loon
+75,Black-throated thrush,Black-throated thrush
+76,Black-winged kite,Black-winged kite
+77,Black-winged pratincole,Black-winged pratincole
+78,Black-winged stilt,Black-winged stilt
+79,Blackstart,Blackstart
+80,Blue rock thrush,Blue rock thrush
+81,Blue-cheeked bee-eater,Blue-cheeked bee-eater
+82,Blue-winged teal,Blue-winged teal
+83,Bluethroat,Bluethroat
+84,Blyths pipit,Blyths pipit
+85,Blyths reed warbler,Blyths reed warbler
+86,Bohemian waxwing,Свиристель
+87,Bolles pigeon,Bolles pigeon
+88,Bonapartes gull,Bonapartes gull
+89,Bonellis eagle,Bonellis eagle
+90,Booted eagle,Booted eagle
+91,Booted warbler,Booted warbler
+92,Boreal owl,Boreal owl
+93,Brambling,Brambling
+94,Brant,Brant
+95,Bridled tern,Bridled tern
+96,Broad-billed sandpiper,Broad-billed sandpiper
+97,Brown booby,Brown booby
+98,Brown fish owl,Brown fish owl
+99,Brown shrike,Brown shrike
+100,Brown-necked raven,Brown-necked raven
+101,Brown-throated martin,Brown-throated martin
+102,Buff-bellied pipit,Buff-bellied pipit
+103,Buff-breasted sandpiper,Buff-breasted sandpiper
+104,Bufflehead,Bufflehead
+105,Bulwers petrel,Bulwers petrel
+106,Cackling goose,Cackling goose
+107,Calandra lark,Calandra lark
+108,Canada goose,Canada goose
+109,Canary Islands chiffchaff,Canary Islands chiffchaff
+110,Canary Islands stonechat,Canary Islands stonechat
+111,Canvasback,Canvasback
+112,Carrion crow,Carrion crow
+113,Caspian gull,Caspian gull
+114,Caspian plover,Caspian plover
+115,Caspian snowcock,Caspian snowcock
+116,Caspian tern,Caspian tern
+117,Cattle egret,Cattle egret
+118,Caucasian grouse,Caucasian grouse
+119,Caucasian snowcock,Caucasian snowcock
+120,Cettis warbler,Cettis warbler
+121,Chestnut bunting,Chestnut bunting
+122,Chukar partridge,Chukar partridge
+123,Cinereous bunting,Cinereous bunting
+124,Cinereous vulture,Cinereous vulture
+125,Cirl bunting,Cirl bunting
+126,Citril finch,Citril finch
+127,Citrine wagtail,Citrine wagtail
+128,Clamorous reed warbler,Clamorous reed warbler
+129,Coal tit,Московка
+130,Collared flycatcher,Collared flycatcher
+131,Collared pratincole,Collared pratincole
+132,Common blackbird,Common blackbird
+133,Common bulbul,Common bulbul
+134,Common buttonquail,Common buttonquail
+135,Common buzzard,Common buzzard
+136,Common chaffinch,Common chaffinch
+137,Common chiffchaff,Common chiffchaff
+138,Common crane,Common crane
+139,Common cuckoo,Common cuckoo
+140,Common eider,Common eider
+141,Common firecrest,Common firecrest
+142,Common goldeneye,Common goldeneye
+143,Common grasshopper warbler,Common grasshopper warbler
+144,Common greenshank,Common greenshank
+145,Common gull,Common gull
+146,Common house martin,Common house martin
+147,Common kestrel,Common kestrel
+148,Common kingfisher,Common kingfisher
+149,Common linnet,Common linnet
+150,Common loon,Common loon
+151,Common merganser,Common merganser
+152,Common moorhen,Common moorhen
+153,Common murre,Common murre
+154,Common nighthawk,Common nighthawk
+155,Common nightingale,Common nightingale
+156,Common pheasant,Common pheasant
+157,Common pochard,Common pochard
+158,Common quail,Common quail
+159,Common raven,Common raven
+160,Common redpoll,Common redpoll
+161,Common redshank,Common redshank
+162,Common redstart,Common redstart
+163,Common reed bunting,Common reed bunting
+164,Common reed warbler,Common reed warbler
+165,Common ringed plover,Common ringed plover
+166,Common rock thrush,Common rock thrush
+167,Common rosefinch,Common rosefinch
+168,Common sandpiper,Common sandpiper
+169,Common scoter,Common scoter
+170,Common shelduck,Common shelduck
+171,Common snipe,Common snipe
+172,Common starling,Common starling
+173,Common swift,Common swift
+174,Common tern,Common tern
+175,Common whitethroat,Common whitethroat
+176,Common wood pigeon,Common wood pigeon
+177,Corn bunting,Corn bunting
+178,Corn crake,Corn crake
+179,Corsican finch,Corsican finch
+180,Corsican nuthatch,Corsican nuthatch
+181,Corys shearwater,Corys shearwater
+182,Cream-colored courser,Cream-colored courser
+183,Crested honey buzzard,Crested honey buzzard
+184,Crested lark,Crested lark
+185,Crested tit,Crested tit
+186,Cretzschmars bunting,Cretzschmars bunting
+187,Crowned sandgrouse,Crowned sandgrouse
+188,Curlew sandpiper,Curlew sandpiper
+189,Cyprus scops owl,Cyprus scops owl
+190,Cyprus warbler,Cyprus warbler
+191,Cyprus wheatear,Cyprus wheatear
+192,Dalmatian pelican,Dalmatian pelican
+193,Dark chanting goshawk,Dark chanting goshawk
+194,Dartford warbler,Dartford warbler
+195,Dead Sea sparrow,Dead Sea sparrow
+196,Demoiselle crane,Demoiselle crane
+197,Desert finch,Desert finch
+198,Desert lark,Desert lark
+199,Desert sparrow,Desert sparrow
+200,Desert wheatear,Desert wheatear
+201,Double-spurred spurfowl,Double-spurred spurfowl
+202,Dunlin,Dunlin
+203,Dunnock,Dunnock
+204,Dunns lark,Dunns lark
+205,Duponts lark,Duponts lark
+206,Dusky thrush,Dusky thrush
+207,Dusky warbler,Dusky warbler
+208,Eastern Bonellis warbler,Eastern Bonellis warbler
+209,Eastern Orphean warbler,Eastern Orphean warbler
+210,Eastern black-eared wheatear,Eastern black-eared wheatear
+211,Eastern imperial eagle,Eastern imperial eagle
+212,Eastern olivaceous warbler,Eastern olivaceous warbler
+213,Eastern rock nuthatch,Eastern rock nuthatch
+214,Eastern subalpine warbler,Eastern subalpine warbler
+215,Eastern yellow wagtail,Eastern yellow wagtail
+216,Egyptian goose,Egyptian goose
+217,Egyptian nightjar,Egyptian nightjar
+218,Egyptian vulture,Egyptian vulture
+219,Eleonoras falcon,Eleonoras falcon
+220,Eurasian blackcap,Eurasian blackcap
+221,Eurasian blue tit,Обыкновенная лазоревка
+222,Eurasian bullfinch,Обыкновенный снегирь
+223,Eurasian collared dove,Eurasian collared dove
+224,Eurasian coot,Eurasian coot
+225,Eurasian crag martin,Eurasian crag martin
+226,Eurasian curlew,Eurasian curlew
+227,Eurasian dotterel,Eurasian dotterel
+228,Eurasian eagle-owl,Eurasian eagle-owl
+229,Eurasian golden oriole,Eurasian golden oriole
+230,Eurasian hobby,Eurasian hobby
+231,Eurasian hoopoe,Eurasian hoopoe
+232,Eurasian jay,Сойка
+233,Eurasian magpie,Обыкновенная сорока
+234,Eurasian nuthatch,Обыкновенный поползень
+235,Eurasian oystercatcher,Eurasian oystercatcher
+236,Eurasian penduline tit,Eurasian penduline tit
+237,Eurasian pygmy owl,Eurasian pygmy owl
+238,Eurasian scops owl,Eurasian scops owl
+239,Eurasian siskin,Eurasian siskin
+240,Eurasian skylark,Eurasian skylark
+241,Eurasian sparrowhawk,Eurasian sparrowhawk
+242,Eurasian spoonbill,Eurasian spoonbill
+243,Eurasian stone-curlew,Eurasian stone-curlew
+244,Eurasian teal,Eurasian teal
+245,Eurasian three-toed woodpecker,Eurasian three-toed woodpecker
+246,Eurasian tree sparrow,Полевой воробей
+247,Eurasian treecreeper,Eurasian treecreeper
+248,Eurasian whimbrel,Eurasian whimbrel
+249,Eurasian wigeon,Eurasian wigeon
+250,Eurasian woodcock,Eurasian woodcock
+251,Eurasian wren,Eurasian wren
+252,Eurasian wryneck,Eurasian wryneck
+253,European bee-eater,European bee-eater
+254,European golden plover,European golden plover
+255,European goldfinch,European goldfinch
+256,European green woodpecker,European green woodpecker
+257,European greenfinch,Обыкновенная зеленушка
+258,European herring gull,European herring gull
+259,European honey buzzard,European honey buzzard
+260,European nightjar,European nightjar
+261,European pied flycatcher,European pied flycatcher
+262,European robin,European robin
+263,European roller,European roller
+264,European serin,European serin
+265,European shag,European shag
+266,European stonechat,European stonechat
+267,European storm petrel,European storm petrel
+268,European turtle dove,European turtle dove
+269,Eyebrowed thrush,Eyebrowed thrush
+270,Fan-tailed raven,Fan-tailed raven
+271,Feas petrel,Feas petrel
+272,Feral pigeon,Feral pigeon
+273,Ferruginous duck,Ferruginous duck
+274,Fieldfare,Fieldfare
+275,Finschs wheatear,Finschs wheatear
+276,Forsters tern,Forsters tern
+277,Franklins gull,Franklins gull
+278,Fulvous babbler,Fulvous babbler
+279,Gadwall,Gadwall
+280,Garden warbler,Garden warbler
+281,Garganey,Garganey
+282,Glaucous gull,Glaucous gull
+283,Glossy ibis,Glossy ibis
+284,Goldcrest,Goldcrest
+285,Golden eagle,Golden eagle
+286,Golden pheasant,Golden pheasant
+287,Graceful prinia,Graceful prinia
+288,Gray-cheeked thrush,Gray-cheeked thrush
+289,Great bittern,Great bittern
+290,Great black-backed gull,Great black-backed gull
+291,Great bustard,Great bustard
+292,Great cormorant,Great cormorant
+293,Great crested grebe,Great crested grebe
+294,Great egret,Great egret
+295,Great grey owl,Great grey owl
+296,Great grey shrike,Great grey shrike
+297,Great reed warbler,Great reed warbler
+298,Great rosefinch,Great rosefinch
+299,Great shearwater,Great shearwater
+300,Great skua,Great skua
+301,Great snipe,Great snipe
+302,Great spotted cuckoo,Great spotted cuckoo
+303,Great spotted woodpecker,Great spotted woodpecker
+304,Great tit,Большая синица
+305,Great white pelican,Great white pelican
+306,Greater flamingo,Greater flamingo
+307,Greater hoopoe-lark,Greater hoopoe-lark
+308,Greater painted-snipe,Greater painted-snipe
+309,Greater sand plover,Greater sand plover
+310,Greater scaup,Greater scaup
+311,Greater short-toed lark,Greater short-toed lark
+312,Greater spotted eagle,Greater spotted eagle
+313,Greater white-fronted goose,Greater white-fronted goose
+314,Greater yellowlegs,Greater yellowlegs
+315,Green sandpiper,Green sandpiper
+316,Green warbler,Green warbler
+317,Greenish warbler,Greenish warbler
+318,Grey heron,Grey heron
+319,Grey hypocolius,Grey hypocolius
+320,Grey partridge,Grey partridge
+321,Grey plover,Grey plover
+322,Grey wagtail,Grey wagtail
+323,Grey-headed woodpecker,Grey-headed woodpecker
+324,Grey-necked bunting,Grey-necked bunting
+325,Greylag goose,Greylag goose
+326,Griffon vulture,Griffon vulture
+327,Gull-billed tern,Gull-billed tern
+328,Gyrfalcon,Gyrfalcon
+329,Harlequin duck,Harlequin duck
+330,Hawfinch,Обыкновенный дубонос
+331,Hazel grouse,Рябчик
+332,Helmeted guineafowl,Helmeted guineafowl
+333,Hen harrier,Hen harrier
+334,Hermit thrush,Hermit thrush
+335,Hooded crow,Серая ворона
+336,Hooded merganser,Hooded merganser
+337,Hooded wheatear,Hooded wheatear
+338,Horned grebe,Horned grebe
+339,Horned lark,Horned lark
+340,Houbara bustard,Houbara bustard
+341,House bunting,House bunting
+342,House crow,House crow
+343,House sparrow,Домовый воробей
+344,Humes leaf warbler,Humes leaf warbler
+345,Iberian chiffchaff,Iberian chiffchaff
+346,Iberian grey shrike,Iberian grey shrike
+347,Iceland gull,Iceland gull
+348,Icterine warbler,Icterine warbler
+349,Iraq babbler,Iraq babbler
+350,Isabelline shrike,Isabelline shrike
+351,Isabelline wheatear,Isabelline wheatear
+352,Italian sparrow,Italian sparrow
+353,Ivory gull,Ivory gull
+354,Jack snipe,Jack snipe
+355,Kentish plover,Kentish plover
+356,Killdeer,Killdeer
+357,King eider,King eider
+358,Kittlitzs plover,Kittlitzs plover
+359,Krupers nuthatch,Krupers nuthatch
+360,Kurdish wheatear,Kurdish wheatear
+361,Lady Amhersts pheasant,Lady Amhersts pheasant
+362,Lanceolated warbler,Lanceolated warbler
+363,Lanner falcon,Lanner falcon
+364,Lapland longspur,Lapland longspur
+365,Lappet-faced vulture,Lappet-faced vulture
+366,Laughing dove,Laughing dove
+367,Laughing gull,Laughing gull
+368,Laurel pigeon,Laurel pigeon
+369,Leachs storm petrel,Leachs storm petrel
+370,Least sandpiper,Least sandpiper
+371,Lesser black-backed gull,Lesser black-backed gull
+372,Lesser crested tern,Lesser crested tern
+373,Lesser grey shrike,Lesser grey shrike
+374,Lesser kestrel,Lesser kestrel
+375,Lesser scaup,Lesser scaup
+376,Lesser spotted eagle,Lesser spotted eagle
+377,Lesser spotted woodpecker,Lesser spotted woodpecker
+378,Lesser white-fronted goose,Lesser white-fronted goose
+379,Lesser whitethroat,Lesser whitethroat
+380,Lesser yellowlegs,Lesser yellowlegs
+381,Levaillants woodpecker,Levaillants woodpecker
+382,Levant sparrowhawk,Levant sparrowhawk
+383,Lichtensteins sandgrouse,Lichtensteins sandgrouse
+384,Little auk,Little auk
+385,Little bittern,Little bittern
+386,Little bunting,Little bunting
+387,Little bustard,Little bustard
+388,Little crake,Little crake
+389,Little curlew,Little curlew
+390,Little egret,Little egret
+391,Little grebe,Little grebe
+392,Little gull,Little gull
+393,Little owl,Little owl
+394,Little ringed plover,Little ringed plover
+395,Little stint,Little stint
+396,Little swift,Little swift
+397,Little tern,Little tern
+398,Long-billed dowitcher,Long-billed dowitcher
+399,Long-billed pipit,Long-billed pipit
+400,Long-eared owl,Long-eared owl
+401,Long-legged buzzard,Long-legged buzzard
+402,Long-tailed duck,Long-tailed duck
+403,Long-tailed jaeger,Long-tailed jaeger
+404,Long-tailed tit,Long-tailed tit
+405,Long-toed stint,Long-toed stint
+406,MacQueens bustard,MacQueens bustard
+407,Madeira firecrest,Madeira firecrest
+408,Mallard,Mallard
+409,Manx shearwater,Manx shearwater
+410,Marbled duck,Marbled duck
+411,Marmoras warbler,Marmoras warbler
+412,Marsh owl,Marsh owl
+413,Marsh sandpiper,Marsh sandpiper
+414,Marsh tit,Черноголовая гаичка
+415,Marsh warbler,Marsh warbler
+416,Masked shrike,Masked shrike
+417,Meadow pipit,Meadow pipit
+418,Mediterranean gull,Mediterranean gull
+419,Mediterranean short-toed lark,Mediterranean short-toed lark
+420,Melodious warbler,Melodious warbler
+421,Menetriess warbler,Menetriess warbler
+422,Merlin,Merlin
+423,Middle spotted woodpecker,Middle spotted woodpecker
+424,Mistle thrush,Mistle thrush
+425,Mongolian finch,Mongolian finch
+426,Montagus harrier,Montagus harrier
+427,Mountain chiffchaff,Mountain chiffchaff
+428,Mourning wheatear,Mourning wheatear
+429,Moussiers redstart,Moussiers redstart
+430,Moustached warbler,Moustached warbler
+431,Mute swan,Mute swan
+432,Namaqua dove,Namaqua dove
+433,Naumanns thrush,Naumanns thrush
+434,Nile Valley sunbird,Nile Valley sunbird
+435,Northern bald ibis,Northern bald ibis
+436,Northern fulmar,Northern fulmar
+437,Northern gannet,Northern gannet
+438,Northern goshawk,Northern goshawk
+439,Northern harrier,Northern harrier
+440,Northern hawk-owl,Northern hawk-owl
+441,Northern lapwing,Northern lapwing
+442,Northern pintail,Northern pintail
+443,Northern shoveler,Northern shoveler
+444,Northern wheatear,Northern wheatear
+445,Nubian nightjar,Nubian nightjar
+446,Olive-backed pipit,Olive-backed pipit
+447,Olive-tree warbler,Olive-tree warbler
+448,Oriental cuckoo,Oriental cuckoo
+449,Oriental skylark,Oriental skylark
+450,Oriental turtle dove,Oriental turtle dove
+451,Ortolan bunting,Ortolan bunting
+452,Osprey,Osprey
+453,Pacific golden plover,Pacific golden plover
+454,Paddyfield warbler,Paddyfield warbler
+455,Pale rockfinch,Pale rockfinch
+456,Palestine sunbird,Palestine sunbird
+457,Pallass grasshopper warbler,Pallass grasshopper warbler
+458,Pallass gull,Pallass gull
+459,Pallass leaf warbler,Pallass leaf warbler
+460,Pallass reed bunting,Pallass reed bunting
+461,Pallid harrier,Pallid harrier
+462,Pallid scops owl,Pallid scops owl
+463,Pallid swift,Pallid swift
+464,Parasitic jaeger,Parasitic jaeger
+465,Parrot crossbill,Parrot crossbill
+466,Pechora pipit,Pechora pipit
+467,Pectoral sandpiper,Pectoral sandpiper
+468,Peregrine falcon,Peregrine falcon
+469,Pharaoh eagle-owl,Pharaoh eagle-owl
+470,Pied avocet,Pied avocet
+471,Pied kingfisher,Pied kingfisher
+472,Pied wheatear,Pied wheatear
+473,Pied-billed grebe,Pied-billed grebe
+474,Pin-tailed sandgrouse,Pin-tailed sandgrouse
+475,Pin-tailed snipe,Pin-tailed snipe
+476,Pine bunting,Pine bunting
+477,Pine grosbeak,Pine grosbeak
+478,Pink-footed goose,Pink-footed goose
+479,Plain swift,Plain swift
+480,Pomarine jaeger,Pomarine jaeger
+481,Purple heron,Purple heron
+482,Purple sandpiper,Purple sandpiper
+483,Pygmy cormorant,Pygmy cormorant
+484,Raddes accentor,Raddes accentor
+485,Raddes warbler,Raddes warbler
+486,Razorbill,Razorbill
+487,Red crossbill,Red crossbill
+488,Red kite,Red kite
+489,Red knot,Red knot
+490,Red phalarope,Red phalarope
+491,Red-backed shrike,Red-backed shrike
+492,Red-billed chough,Red-billed chough
+493,Red-breasted flycatcher,Red-breasted flycatcher
+494,Red-breasted goose,Red-breasted goose
+495,Red-breasted merganser,Red-breasted merganser
+496,Red-crested pochard,Red-crested pochard
+497,Red-flanked bluetail,Red-flanked bluetail
+498,Red-footed falcon,Red-footed falcon
+499,Red-fronted serin,Red-fronted serin
+500,Red-headed bunting,Red-headed bunting
+501,Red-knobbed coot,Red-knobbed coot
+502,Red-legged partridge,Red-legged partridge
+503,Red-necked grebe,Red-necked grebe
+504,Red-necked nightjar,Red-necked nightjar
+505,Red-necked phalarope,Red-necked phalarope
+506,Red-necked stint,Red-necked stint
+507,Red-rumped swallow,Red-rumped swallow
+508,Red-rumped wheatear,Red-rumped wheatear
+509,Red-tailed shrike,Red-tailed shrike
+510,Red-tailed wheatear,Red-tailed wheatear
+511,Red-throated loon,Red-throated loon
+512,Red-throated pipit,Red-throated pipit
+513,Red-throated thrush,Red-throated thrush
+514,Red-wattled lapwing,Red-wattled lapwing
+515,Redhead,Redhead
+516,Redwing,Redwing
+517,Richards pipit,Richards pipit
+518,Ring ouzel,Ring ouzel
+519,Ring-billed gull,Ring-billed gull
+520,Ring-necked duck,Ring-necked duck
+521,River warbler,River warbler
+522,Rock bunting,Rock bunting
+523,Rock martin,Rock martin
+524,Rock partridge,Rock partridge
+525,Rock pigeon,Сизый голубь
+526,Rock pipit,Rock pipit
+527,Rock ptarmigan,Rock ptarmigan
+528,Rock sparrow,Rock sparrow
+529,Rook,Rook
+530,Roseate tern,Roseate tern
+531,Rosss gull,Rosss gull
+532,Rosy starling,Rosy starling
+533,Rough-legged buzzard,Rough-legged buzzard
+534,Royal tern,Royal tern
+535,Ruddy duck,Ruddy duck
+536,Ruddy shelduck,Ruddy shelduck
+537,Ruddy turnstone,Ruddy turnstone
+538,Ruff,Ruff
+539,Rufous-tailed scrub robin,Rufous-tailed scrub robin
+540,Ruppells vulture,Ruppells vulture
+541,Ruppells warbler,Ruppells warbler
+542,Rustic bunting,Rustic bunting
+543,Sabines gull,Sabines gull
+544,Saker falcon,Saker falcon
+545,Sand martin,Sand martin
+546,Sand partridge,Sand partridge
+547,Sanderling,Sanderling
+548,Sandwich tern,Sandwich tern
+549,Sardinian warbler,Sardinian warbler
+550,Savis warbler,Savis warbler
+551,Sedge warbler,Sedge warbler
+552,See-see partridge,See-see partridge
+553,Semicollared flycatcher,Semicollared flycatcher
+554,Semipalmated plover,Semipalmated plover
+555,Semipalmated sandpiper,Semipalmated sandpiper
+556,Senegal coucal,Senegal coucal
+557,Senegal thick-knee,Senegal thick-knee
+558,Sharp-tailed sandpiper,Sharp-tailed sandpiper
+559,Short-billed dowitcher,Short-billed dowitcher
+560,Short-eared owl,Short-eared owl
+561,Short-toed snake eagle,Short-toed snake eagle
+562,Short-toed treecreeper,Short-toed treecreeper
+563,Siberian accentor,Siberian accentor
+564,Siberian crane,Siberian crane
+565,Siberian jay,Siberian jay
+566,Siberian rubythroat,Siberian rubythroat
+567,Siberian sand plover,Siberian sand plover
+568,Siberian stonechat,Siberian stonechat
+569,Siberian thrush,Siberian thrush
+570,Sichuan tit,Sichuan tit
+571,Sinai rosefinch,Sinai rosefinch
+572,Slender-billed gull,Slender-billed gull
+573,Smew,Smew
+574,Snow bunting,Snow bunting
+575,Snow goose,Snow goose
+576,Snowy owl,Snowy owl
+577,Sociable lapwing,Sociable lapwing
+578,Solitary sandpiper,Solitary sandpiper
+579,Sombre tit,Sombre tit
+580,Song thrush,Song thrush
+581,Sooty falcon,Sooty falcon
+582,Sooty gull,Sooty gull
+583,Sooty shearwater,Sooty shearwater
+584,Sooty tern,Sooty tern
+585,Sora,Sora
+586,Spanish imperial eagle,Spanish imperial eagle
+587,Spanish sparrow,Spanish sparrow
+588,Spectacled warbler,Spectacled warbler
+589,Spotless starling,Spotless starling
+590,Spotted crake,Spotted crake
+591,Spotted flycatcher,Spotted flycatcher
+592,Spotted nutcracker,Spotted nutcracker
+593,Spotted redshank,Spotted redshank
+594,Spotted sandgrouse,Spotted sandgrouse
+595,Spotted sandpiper,Spotted sandpiper
+596,Spur-winged lapwing,Spur-winged lapwing
+597,Squacco heron,Squacco heron
+598,Stellers eider,Stellers eider
+599,Steppe eagle,Steppe eagle
+600,Stilt sandpiper,Stilt sandpiper
+601,Stock dove,Stock dove
+602,Streaked scrub warbler,Streaked scrub warbler
+603,Striated heron,Striated heron
+604,Striolated bunting,Striolated bunting
+605,Surf scoter,Surf scoter
+606,Swainsons thrush,Swainsons thrush
+607,Swinhoes storm petrel,Swinhoes storm petrel
+608,Sykess warbler,Sykess warbler
+609,Syrian serin,Syrian serin
+610,Syrian woodpecker,Syrian woodpecker
+611,Taiga bean goose,Taiga bean goose
+612,Taiga flycatcher,Taiga flycatcher
+613,Tawny eagle,Tawny eagle
+614,Tawny owl,Tawny owl
+615,Tawny pipit,Tawny pipit
+616,Temmincks lark,Temmincks lark
+617,Temmincks stint,Temmincks stint
+618,Tenerife blue chaffinch,Tenerife blue chaffinch
+619,Terek sandpiper,Terek sandpiper
+620,Theklas lark,Theklas lark
+621,Thick-billed lark,Thick-billed lark
+622,Thick-billed murre,Thick-billed murre
+623,Thick-billed warbler,Thick-billed warbler
+624,Thrush nightingale,Thrush nightingale
+625,Tibetan sand plover,Tibetan sand plover
+626,Tree pipit,Tree pipit
+627,Tristrams starling,Tristrams starling
+628,Tristrams warbler,Tristrams warbler
+629,Trocaz pigeon,Trocaz pigeon
+630,Trumpeter finch,Trumpeter finch
+631,Tufted duck,Tufted duck
+632,Tundra bean goose,Tundra bean goose
+633,Tundra swan,Tundra swan
+634,Turkestan short-toed lark,Turkestan short-toed lark
+635,Twite,Twite
+636,Two-barred crossbill,Two-barred crossbill
+637,Two-barred warbler,Two-barred warbler
+638,Unknown,Unknown
+639,Upchers warbler,Upchers warbler
+640,Upland sandpiper,Upland sandpiper
+641,Ural owl,Ural owl
+642,Veery,Veery
+643,Velvet scoter,Velvet scoter
+644,Verreauxs eagle,Verreauxs eagle
+645,Wallcreeper,Wallcreeper
+646,Water pipit,Water pipit
+647,Water rail,Water rail
+648,Western Bonellis warbler,Western Bonellis warbler
+649,Western Orphean warbler,Western Orphean warbler
+650,Western black-eared wheatear,Western black-eared wheatear
+651,Western capercaillie,Western capercaillie
+652,Western jackdaw,Western jackdaw
+653,Western marsh harrier,Western marsh harrier
+654,Western olivaceous warbler,Western olivaceous warbler
+655,Western reef heron,Western reef heron
+656,Western rock nuthatch,Western rock nuthatch
+657,Western sandpiper,Western sandpiper
+658,Western subalpine warbler,Western subalpine warbler
+659,Western swamphen,Western swamphen
+660,Western yellow wagtail,Western yellow wagtail
+661,Whinchat,Whinchat
+662,Whiskered tern,Whiskered tern
+663,White stork,White stork
+664,White wagtail,White wagtail
+665,White-backed woodpecker,White-backed woodpecker
+666,White-cheeked tern,White-cheeked tern
+667,White-crowned wheatear,White-crowned wheatear
+668,White-eared bulbul,White-eared bulbul
+669,White-eyed gull,White-eyed gull
+670,White-faced storm petrel,White-faced storm petrel
+671,White-headed duck,White-headed duck
+672,White-rumped sandpiper,White-rumped sandpiper
+673,White-rumped swift,White-rumped swift
+674,White-spectacled bulbul,White-spectacled bulbul
+675,White-tailed eagle,White-tailed eagle
+676,White-tailed lapwing,White-tailed lapwing
+677,White-throated dipper,White-throated dipper
+678,White-throated kingfisher,White-throated kingfisher
+679,White-throated robin,White-throated robin
+680,White-winged lark,White-winged lark
+681,White-winged redstart,White-winged redstart
+682,White-winged scoter,White-winged scoter
+683,White-winged snowfinch,White-winged snowfinch
+684,White-winged tern,White-winged tern
+685,Whites thrush,Whites thrush
+686,Whooper swan,Whooper swan
+687,Willow ptarmigan,Willow ptarmigan
+688,Willow tit,Буроголовая гаичка
+689,Willow warbler,Willow warbler
+690,Wilsons phalarope,Wilsons phalarope
+691,Wilsons storm petrel,Wilsons storm petrel
+692,Wood sandpiper,Wood sandpiper
+693,Wood warbler,Wood warbler
+694,Woodchat shrike,Woodchat shrike
+695,Woodlark,Woodlark
+696,Yelkouan shearwater,Yelkouan shearwater
+697,Yellow-billed cuckoo,Yellow-billed cuckoo
+698,Yellow-billed loon,Yellow-billed loon
+699,Yellow-breasted bunting,Yellow-breasted bunting
+700,Yellow-browed bunting,Yellow-browed bunting
+701,Yellow-browed warbler,Yellow-browed warbler
+702,Yellow-legged gull,Yellow-legged gull
+703,Yellow-throated sparrow,Yellow-throated sparrow
+704,Yellowhammer,Yellowhammer
+705,Zinos petrel,Zinos petrel
+706,Zitting cisticola,Zitting cisticola
